@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Education – Sophie</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="education.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="link.html">Contact</a>
+</nav>
+
+    <audio id="bgMusic" loop>
+    <source src="Ben Howard - Old Pine.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="toggleMusic()" class="music-btn">♫</button>
+
+<script>
+const music = document.getElementById("bgMusic");
+
+if (localStorage.getItem("musicPlaying") === "yes") {
+    music.play();
+}
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        localStorage.setItem("musicPlaying", "yes");
+    } else {
+        music.pause();
+        localStorage.setItem("musicPlaying", "no");
+    }
+}
+</script>
+
+
+    <h1>My Education Journey</h1>
+    <p class="subtitle">Every phase shaped who I am today </p>
+
+    <div class="container">
+
+            <div class="edu-card" id="kindergarten">
+    <h2>Kindergarten</h2>
+    <span>Smart Reader Kids & Raudhatul Jannah | 2009 – 2011  </span>
+
+    <div class="edu-content">
+        <img src="kindergarten.jpg" alt="Kindergarten" class="edu-img">
+
+        <p>
+            My early foundation where curiosity began, learning discipline,
+            friendships, and discovering the joy of knowledge.
+        </p>
+    </div>
+
+    <div class="edu-map">
+    <iframe 
+        src="https://www.google.com/maps?q=42,+Jalan+7/7b,+Seksyen+7+Bandar+Baru+Bangi,+Selangor&output=embed"
+        loading="lazy">
+    </iframe>
+</div>
+
+</div>
+
+            <div class="edu-card" id="primary">
+    <h2>Primary School</h2>
+    <span>SK Seksyen 7 Bandar Baru Bangi | 2012 – 2017 </span>
+
+    <div class="edu-content">
+        <img src="primary.jpg" alt="Primary School" class="edu-img">
+
+        <p>
+                Building strong basics, learning responsibility, teamwork,
+                and developing early confidence.
+            </p>
+            <p><strong>UPSR:</strong> 5A 1B</p>
+    </div>
+
+    <div class="edu-map">
+    <iframe 
+        src="https://www.google.com/maps?q=Sekolah+Kebangsaan+Seksyen+7+Bandar+Baru+Bangi+Selangor&output=embed"
+        loading="lazy">
+    </iframe>
+</div>
+
+</div>
+
+            <div class="edu-card" id="secondary">
+    <h2>Secondary School</h2>
+    <span>SMK Bandar Rinching | 2018 – 2022 </span>
+
+    <div class="edu-content">
+        <img src="secondary3.jpg" alt="Secondary School" class="edu-img">
+
+        <p>
+                A phase of growth, self-discovery, challenges, and unforgettable
+                memories that shaped my resilience.
+            </p>
+            <p><strong>SPM:</strong> 6A 2B</p>
+        </div>
+
+    <div class="edu-map">
+    <iframe 
+        src="https://www.google.com/maps?q=SMK+Bandar+Rinching+Semenyih+Selangor&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+</div>
+
+            <div class="edu-card" id="uitm">
+    <h2>Diploma in Information Management</h2>
+    <span>UiTM | 2023 – Present</span>
+
+    <div class="edu-content">
+        <img src="sophie 7.jpg" alt="UiTM" class="edu-img">
+
+        <div>
+            <p>Main areas I have explored:</p>
+            <ul>
+                <li>Information systems & databases</li>
+                <li>Records and archival management</li>
+                <li>Metadata and digital information</li>
+                <li>Information organization & retrieval</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="edu-map">
+    <iframe 
+        src="https://www.google.com/maps?q=UiTM+Kampus+Segamat+Johor&output=embed"
+        loading="lazy">
+    </iframe>
+</div>
+
+</div>
+
+
+            <div class="edu-card">
+    <h2>Academic Milestones</h2>
+    <span>Throughout my studies</span>
+
+    <div class="edu-content">
+        <img src="sophie 13.jpg" alt="Milestones" class="edu-img">
+
+        <div>
+            <p>Key learning phases:</p>
+            <ol>
+                <li>Building strong academic foundations</li>
+                <li>Developing critical thinking skills</li>
+                <li>Applying theory into practical projects</li>
+                <li>Preparing for professional growth</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+        </div>
+
+        <div class="fun-box">
+            <h3> Notes </h3>
+            <p>
+                I believe education isn’t just about grades, but about growth,
+                healing, and finding meaning in every lesson learned.
+            </p>
+        </div>
+
+        <a href="introduction.html" class="back-btn">← Back to Home</a>
+
+    </div>
+
+</body>
+</html>
